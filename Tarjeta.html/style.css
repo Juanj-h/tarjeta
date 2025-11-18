@@ -1,0 +1,14 @@
+.button {
+    display: inline-block;
+    padding: 15px  35px;
+    color: #e9e9e9;
+    text-decoration: none;
+}
+
+.imagen {
+width: 180px  300px;   
+}
+
+.contenedor {
+    text-align: center;
+}
